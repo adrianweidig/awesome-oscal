@@ -1,0 +1,15 @@
+# Awesome OSCAL — community resources
+
+> Fork of oscal-club/awesome-oscal. A curated directory of tools, learning resources and articles on the Open Security Controls Assessment Language (OSCAL).
+
+Use the collection to find OSCAL tools and learning material. Listings are community references, not an assurance of production readiness.
+
+## Start here
+
+- [Repository overview](https://raw.githubusercontent.com/adrianweidig/awesome-oscal/main/README.md)
+- [How entries are contributed](https://raw.githubusercontent.com/adrianweidig/awesome-oscal/main/CONTRIBUTING.md)
+- [Licence](https://raw.githubusercontent.com/adrianweidig/awesome-oscal/main/LICENSE)
+
+## Project references
+
+- [Upstream · oscal-club/awesome-oscal](https://github.com/oscal-club/awesome-oscal)
